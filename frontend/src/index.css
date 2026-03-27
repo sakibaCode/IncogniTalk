@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-textDark font-sans overflow-x-hidden antialiased min-h-screen relative;
+  }
+}
+
+.box {
+  @apply bg-card border border-borderLight rounded-2xl shadow-soft;
+}
+
+/* Elegant SVG Floral Pattern Generator */
+.bg-floral {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M54.627 0l1.43 1.43-23.86 23.861L29.61 22.7l23.585-23.584h1.431zm-1.43 0l-23.86 23.86-2.585-2.585L49.721 0h3.475zM22.7 29.61L1.43 8.341 0 6.911V3.436L26.195 29.63l-3.495-.02zm-3.496.02L2.585 12.01 0 9.425v3.475l19.206 19.215v-2.484zm3.496-6.91l-19.215-19.205V0h2.485l16.73 16.73v9.99zm-3.496-3.474L0 0h2.485l16.719 16.719v2.485zM59.999 60H56.54L30.346 33.806l3.496.02L60 60zM40.793 60l19.206-19.205V38.31L40.793 57.515V60zm-3.474-3.496L60 33.805v-2.484L37.319 54.02v2.484zM60 60l-22.681-22.68L33.824 33.82 60 60zm-27.319 0H30.197L60 30.196v2.484L32.681 60zM0 60l22.7-22.681 3.494.02L0 60h0zm0-3.495L19.205 37.3 0 18.093v2.484L16.72 37.3 0 54.02v2.484zM33.8 60l-22.68-22.68 2.585-2.585L33.8 54.914v5.085zm-3.474-3.495l-16.72-16.72-2.485 2.484 19.205 19.205v-4.969z' fill='%238A151B' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+  background-position: center;
+  /* Ensure it's fixed so scrolling looks nice */
+  background-attachment: fixed;
+}
